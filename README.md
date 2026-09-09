@@ -1,50 +1,78 @@
-# I'm Shalinth Adithyan
+# Shalinth Adithyan
 
-I'm an aspiring iOS developer with a passion for building thoughtful, high-quality applications using Swift and SwiftUI. I enjoy transforming ideas into intuitive products that are simple to use, visually polished, and built with scalability in mind.
+**iOS Developer — Swift & SwiftUI** · Pondicherry, India
 
-My journey into iOS development has been driven by curiosity and a desire to continuously improve. Every project I build teaches me something new, whether it's designing reusable components, implementing clean architecture, optimising performance, or creating seamless user experiences. I believe that great software is not only functional but also enjoyable to use.
+I build and ship iOS applications end to end: design, architecture, App Store submission, and the unglamorous work after launch. I care about apps that feel considered — fast to open, obvious to use, and built so the next feature doesn't require tearing the last one apart.
 
-## What I'm Currently Working On
+Most of what I know came from shipping. Every project below taught me something I couldn't have read about: how Screen Time entitlements actually behave on device, why launch time matters more than any feature, what App Store review will and won't accept.
 
-* Building production-ready iOS applications
-* Developing AI-powered mobile experiences
-* Exploring scalable SwiftUI architecture
-* Improving app performance and code quality
-* Creating reusable UI components and design systems
+---
 
-## Technologies I Work With
+## Shipped
 
-* Swift
-* SwiftUI
-* SwiftData
-* UIKit
-* MVVM Architecture
-* Async/Await
-* URLSession
-* REST APIs
-* Git & GitHub
-* Xcode
+**Zen-ly** — Focus app, live on the App Store
+Blocks distracting apps and sites during focus sessions using Apple's Screen Time stack (FamilyControls, ManagedSettings, DeviceActivityMonitor). Session profiles, streaks, and analytics. Cut cold launch from 9.7s to 2.4s by reworking how the shield extension loads.
+`Swift` `SwiftUI` `Screen Time API` `Core Data` `CloudKit`
 
-## Projects
+**Shelf** — Local-first text clipper for Chrome and Safari, v1.0.0
+Select any passage on a page, save it with its source and timestamp, and find it again later. No account, no server, no network requests — enforced at the CSP level, not just promised in a privacy policy. Everything lives in IndexedDB on your machine. No bundler, no framework, no runtime dependencies.
+`JavaScript` `Chrome MV3` `Safari Web Extensions` `IndexedDB`
+→ [github.com/shalinth-adith/Shelf](https://github.com/shalinth-adith/Shelf)
 
-Over the past few years, I've built applications that solve real problems while strengthening my understanding of modern iOS development.
+**Tweli** — Private shared space for two people, submitted to the App Store
+Reminders, countdowns, moods, open-when letters, and virtual dates for couples apart. Built around a single shared-space data model rather than a chat thread.
+`Swift` `SwiftUI` `Firebase`
 
-* **Zenly** – A focus and productivity application designed to help users minimise distractions and stay present.
-* **Tweli** – An iOS application focused on delivering a clean and intuitive user experience while experimenting with scalable SwiftUI architecture.
-* **Huddle** – A real-time messaging application built using modern SwiftUI patterns and responsive interface design.
-* **SweetUI** – A reusable SwiftUI component library for building consistent and elegant user interfaces.
-* **Expense Tracker** – A personal finance application featuring local data persistence and intuitive expense management.
-* **Mission Log** – A NASA missions application showcasing JSON parsing, Codable, NavigationStack, and structured data presentation.
-* **LitLog** – A digital reading journal for tracking books, ratings, and personal reviews.
+---
 
-Each project has helped me deepen my understanding of application architecture, state management, networking, data persistence, and interface design.
+## In progress
 
-## My Approach
+**Costbook** — Recipe costing for small restaurants and cloud kitchens
+Built from a real problem: cafés run their food costing in broken spreadsheets, or not at all. Handles nested sub-recipes with cycle detection, unit conversion across weight/volume/count, and live re-costing when an ingredient rate changes. The costing engine is isolated from the app layer and covered by 362 tests, because a costing bug hands you a plausible wrong number instead of a crash.
+`TypeScript` `Next.js` `React`
 
-I enjoy writing clean, maintainable code and believe that learning never stops. I like exploring new technologies, experimenting with better ways to solve problems, and refining every project I build. My goal is to create applications that are reliable, performant, and enjoyable for people to use.
+---
 
-## Looking Ahead
+## Experience
 
-I'm currently seeking opportunities as a Junior iOS Developer or iOS Intern where I can contribute to meaningful products, collaborate with experienced engineers, and continue growing as a software developer.
+**Mobile App Developer Intern — BrewApps**
+Cross-platform production work in Flutter, including AI-assisted features. First exposure to shipping inside a team rather than solo.
 
-Thank you for visiting my profile. Feel free to explore my repositories, and don't hesitate to reach out if you'd like to collaborate or discuss iOS development.
+---
+
+## Earlier projects
+
+Built while learning the fundamentals, and still useful references:
+
+- **Huddle** — Shared family list with a home screen widget, synced across devices (`SwiftData` `CloudKit` `WidgetKit`)
+- **SweetUI** — Reusable SwiftUI component library for consistent interfaces
+- **Expense Tracker** — Personal finance app with local persistence
+- **Mission Log** — NASA missions browser: `Codable`, JSON parsing, `NavigationStack`
+- **LitLog** — Reading journal for books, ratings, and reviews
+
+---
+
+## Tools
+
+**iOS** — Swift, SwiftUI, UIKit, SwiftData, Core Data, CloudKit, WidgetKit, Screen Time API, async/await, URLSession, MVVM
+
+**Also** — Flutter/Dart, TypeScript, Next.js, React, Firebase, REST APIs, Git, Xcode
+
+**Workflow** — I use Claude Code as a real part of how I build: architecture, feature scaffolding, tests, refactors. Everything gets reviewed and tested before it ships. It's how Costbook reached 362 tests without taking a year.
+
+---
+
+## Currently
+
+- Zen-ly 2.0 — new session flows and analytics
+- Getting Shelf through Chrome Web Store review
+- Building Costbook toward a first real customer
+- Running paid acquisition experiments on Zen-ly to learn the growth side properly
+
+---
+
+## Looking ahead
+
+Open to **iOS Developer** roles, remote or on-site, and to freelance app work. If you're building something in Swift and want someone who has actually taken an app through review, [get in touch](https://www.linkedin.com/in/shalinth-adithyan).
+
+[GitHub](https://github.com/shalinth-adith) · [LinkedIn](https://www.linkedin.com/in/shalinth-adithyan) · shalinth.adith@outlook.com
