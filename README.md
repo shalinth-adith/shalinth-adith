@@ -10,7 +10,7 @@ Most of what I know came from shipping. Every project below taught me something 
 
 ## Shipped
 
-**Zen-ly** — Focus app, live on the App Store
+**NoFeed** — Focus app, live on the App Store
 Blocks distracting apps and sites during focus sessions using Apple's Screen Time stack (FamilyControls, ManagedSettings, DeviceActivityMonitor). Session profiles, streaks, and analytics. Cut cold launch from 9.7s to 2.4s by reworking how the shield extension loads.
 `Swift` `SwiftUI` `Screen Time API` `Core Data` `CloudKit`
 
@@ -64,7 +64,7 @@ Built while learning the fundamentals, and still useful references:
 
 ## Currently
 
-- Zen-ly 2.0 — new session flows and analytics
+- NoFeed 2.0 — new session flows and analytics
 - Getting Shelf through Chrome Web Store review
 - Building Costbook toward a first real customer
 - Running paid acquisition experiments on Zen-ly to learn the growth side properly
