@@ -1,6 +1,8 @@
 # Shalinth Adithyan
 
-**iOS Developer — Swift & SwiftUI** · Pondicherry, India
+**Mobile App Developer — Swift, SwiftUI & Flutter** · Pondicherry, India
+
+Three iOS apps on the App Store, one browser extension on the Chrome Web Store.
 
 I build and ship iOS applications end to end: design, architecture, App Store submission, and the unglamorous work after launch. I care about apps that feel considered — fast to open, obvious to use, and built so the next feature doesn't require tearing the last one apart.
 
@@ -10,18 +12,24 @@ Most of what I know came from shipping. Every project below taught me something 
 
 ## Shipped
 
-**NoFeed** — Focus app, live on the App Store
+**NoFeed** — Focus app, [live on the App Store](https://apps.apple.com/us/app/nofeed/id6781226387)
 Blocks distracting apps and sites during focus sessions using Apple's Screen Time stack (FamilyControls, ManagedSettings, DeviceActivityMonitor). Session profiles, streaks, and analytics. Cut cold launch from 9.7s to 2.4s by reworking how the shield extension loads.
 `Swift` `SwiftUI` `Screen Time API` `Core Data` `CloudKit`
+→ [github.com/shalinth-adith/NoFeed](https://github.com/shalinth-adith/NoFeed)
 
-**Shelf** — Local-first text clipper for Chrome and Safari, v1.0.0
+**Tweli** — Private shared space for two people, [live on the App Store](https://apps.apple.com/us/app/tweli-together-always/id6789085871)
+Reminders, countdowns, moods, open-when letters, and virtual dates for couples apart. Built around a single shared-space data model rather than a chat thread. Four home screen widgets.
+`Swift` `SwiftUI` `Firebase` `WidgetKit`
+
+**TidyKeep** — iPhone storage cleaner, [live on the App Store](https://apps.apple.com/us/app/tidykeep/id6816012774)
+Finds similar photos, screenshots, large videos and duplicate contacts, entirely on the device. No account and no network access. Nothing is deleted without approval on a final Review screen, and contacts are backed up before any merge. Covered by 161 tests.
+`Swift` `SwiftUI` `Vision` `PhotoKit` `Contacts`
+→ [github.com/shalinth-adith/Tidykeep](https://github.com/shalinth-adith/Tidykeep)
+
+**Shelf** — Local-first text clipper for Chrome and Safari, [live on the Chrome Web Store](https://chromewebstore.google.com/detail/jcaohideamcbjblhfiobpflhegnjealk)
 Select any passage on a page, save it with its source and timestamp, and find it again later. No account, no server, no network requests — enforced at the CSP level, not just promised in a privacy policy. Everything lives in IndexedDB on your machine. No bundler, no framework, no runtime dependencies.
 `JavaScript` `Chrome MV3` `Safari Web Extensions` `IndexedDB`
-→ [github.com/shalinth-adith/Shelf](https://github.com/shalinth-adith/Shelf)
-
-**Tweli** — Private shared space for two people, submitted to the App Store
-Reminders, countdowns, moods, open-when letters, and virtual dates for couples apart. Built around a single shared-space data model rather than a chat thread.
-`Swift` `SwiftUI` `Firebase`
+→ [github.com/shalinth-adith/Shelf-It](https://github.com/shalinth-adith/Shelf-It)
 
 ---
 
@@ -30,6 +38,14 @@ Reminders, countdowns, moods, open-when letters, and virtual dates for couples a
 **Costbook** — Recipe costing for small restaurants and cloud kitchens
 Built from a real problem: cafés run their food costing in broken spreadsheets, or not at all. Handles nested sub-recipes with cycle detection, unit conversion across weight/volume/count, and live re-costing when an ingredient rate changes. The costing engine is isolated from the app layer and covered by 362 tests, because a costing bug hands you a plausible wrong number instead of a crash.
 `TypeScript` `Next.js` `React`
+
+**Untouched** — iOS camera app, in TestFlight beta
+Written in Swift 6 with strict concurrency and covered by 173 tests.
+`Swift 6` `SwiftUI`
+
+**F1 Apex** — Real-time Formula 1 dashboard
+Reads the live timing feed over WebSockets and streams it to the browser through Cloudflare Workers.
+`TypeScript` `WebSockets` `Cloudflare Workers`
 
 ---
 
@@ -64,15 +80,15 @@ Built while learning the fundamentals, and still useful references:
 
 ## Currently
 
-- NoFeed 2.0 — new session flows and analytics
-- Getting Shelf through Chrome Web Store review
+- Getting Untouched from TestFlight beta to the App Store
+- NoFeed 2.3 — in TestFlight
 - Building Costbook toward a first real customer
-- Running paid acquisition experiments on Zen-ly to learn the growth side properly
+- Sharing what I build every week on [LinkedIn](https://www.linkedin.com/in/shalinth-adithyan)
 
 ---
 
 ## Looking ahead
 
-Open to **iOS Developer** roles, remote or on-site, and to freelance app work. If you're building something in Swift and want someone who has actually taken an app through review, [get in touch](https://www.linkedin.com/in/shalinth-adithyan).
+Open to **iOS and Flutter developer** roles, remote or on-site, and to freelance app work. If you're building something in Swift and want someone who has actually taken an app through review, [get in touch](https://www.linkedin.com/in/shalinth-adithyan).
 
 [GitHub](https://github.com/shalinth-adith) · [LinkedIn](https://www.linkedin.com/in/shalinth-adithyan) · shalinth.adith@outlook.com
