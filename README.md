@@ -4,6 +4,8 @@
 
 Three iOS apps on the App Store, one browser extension on the Chrome Web Store.
 
+**Portfolio:** [shalinth-adith.github.io/Portfolio](https://shalinth-adith.github.io/Portfolio/)
+
 I build and ship iOS applications end to end: design, architecture, App Store submission, and the unglamorous work after launch. I care about apps that feel considered — fast to open, obvious to use, and built so the next feature doesn't require tearing the last one apart.
 
 Most of what I know came from shipping. Every project below taught me something I couldn't have read about: how Screen Time entitlements actually behave on device, why launch time matters more than any feature, what App Store review will and won't accept.
@@ -91,4 +93,4 @@ Built while learning the fundamentals, and still useful references:
 
 Open to **iOS and Flutter developer** roles, remote or on-site, and to freelance app work. If you're building something in Swift and want someone who has actually taken an app through review, [get in touch](https://www.linkedin.com/in/shalinth-adithyan).
 
-[GitHub](https://github.com/shalinth-adith) · [LinkedIn](https://www.linkedin.com/in/shalinth-adithyan) · shalinth.adith@outlook.com
+[Portfolio](https://shalinth-adith.github.io/Portfolio/) · [GitHub](https://github.com/shalinth-adith) · [LinkedIn](https://www.linkedin.com/in/shalinth-adithyan) · [X](https://x.com/ShalinthAdith13) · shalinth.adith@outlook.com
